@@ -18,25 +18,25 @@
     oxid:      { kort: 'Aluminiumoxid utvinns',    fas: 'Tillverkning', text: 'Bauxiten renas till aluminiumoxid på ett raffinaderi.' },
     asmalt:    { kort: 'Aluminium smälts',         fas: 'Tillverkning', text: 'Aluminiumoxiden smälts i ett smältverk med mycket el till aluminium.' },
     vals:      { kort: 'Plåt valsas',              fas: 'Tillverkning', text: 'Aluminiumet valsas till tunn plåt.' },
-    aburk:     { kort: 'Burken formas',            fas: 'Användning',   text: 'Plåten pressas till en burk som fylls med dryck.' },
+    aburk:     { kort: 'Burken formas',            fas: 'Tillverkning',   text: 'Plåten pressas till en burk som fylls med dryck.' },
     /* --- papperspåse --- */
     tall:      { kort: 'Tallar avverkas',          fas: 'Råvara',      text: 'Papper görs av ved från tall och gran.' },
     flis:      { kort: 'Ved blir flis',            fas: 'Tillverkning', text: 'Veden huggs till flis och kokas med kemikalier till pappersmassa.' },
     pmassa:    { kort: 'Massan blir papper',       fas: 'Tillverkning', text: 'Massan pressas och torkas till papper.' },
     pase:      { kort: 'Påsen limmas',             fas: 'Tillverkning', text: 'Pappret klipps och limmas till en påse.' },
     /* --- bomullst-shirt --- */
-    bomull:    { kort: 'Bomull odlas',             fas: 'Råvara',      text: 'Bomull växer i fröna på bomullsplantan, som behöver mycket vatten.' },
+    bomull:    { kort: 'Bomull odlas',             fas: 'Råvara',      text: 'Bomullens fibrer växer runt fröna i bomullsplantans kapslar, och plantan behöver mycket vatten.' },
     garn:      { kort: 'Bomullen blir garn',       fas: 'Tillverkning', text: 'Bomullen skördas, rensas och spinns till garn.' },
     tyg:       { kort: 'Garnet vävs',              fas: 'Tillverkning', text: 'Garnet vävs till ett tyg på en vävstol.' },
     tshirt:    { kort: 'Tröjan sys',               fas: 'Tillverkning', text: 'Tyget klipps och sys till en t-shirt.' },
     /* --- burk efter användning --- */
     adricks:   { kort: 'Burken dricks upp',        fas: 'Användning',   text: 'När burken är tom är den fortfarande gjord av aluminium.' },
     apantas:   { kort: 'Burken pantas',            fas: 'Insamling',    text: 'Burken lämnas i pantautomaten och pengarna betalas tillbaka.' },
-    asamlas:   { kort: 'Burkar samlas',            fas: 'Återvinning',  text: 'Pantade burkar samlas ihop och krossas till små balar.' },
-    asmalts:   { kort: 'Aluminium smälts om',      fas: 'Återvinning',  text: 'Burkarna smälts om till ny aluminium.' },
+    asamlas:   { kort: 'Burkar samlas',            fas: 'Återvinning',  text: 'Pantade burkar samlas ihop och pressas till balar.' },
+    asmalts:   { kort: 'Aluminium smälts om',      fas: 'Återvinning',  text: 'Burkarna smälts om till nytt aluminium.' },
     anyburk:   { kort: 'Ny burk',                  fas: 'Återvinning',  text: 'Av det gamla aluminiumet blir det nya burkar.' },
     /* --- PET-flaska --- */
-    ppantas:   { kort: 'Flaskan pantas',           fas: 'Användning',   text: 'Den tomma PET-flaskan lämnas i pantautomaten.' },
+    ppantas:   { kort: 'Flaskan pantas',           fas: 'Insamling',   text: 'Den tomma PET-flaskan lämnas i pantautomaten.' },
     psorteras: { kort: 'Flaskorna sorteras',       fas: 'Insamling',    text: 'Flaskorna sorteras efter färg på återvinningsanläggningen.' },
     pflingor:  { kort: 'Krossas till flingor',     fas: 'Återvinning',  text: 'Flaskorna krossas till flingor och tvättas rena.' },
     pgranulat: { kort: 'Flingorna smälts',         fas: 'Återvinning',  text: 'Flingorna smälts om till granulat, små plastkorn.' },
@@ -58,7 +58,7 @@
     komp:      { kort: 'Delar tillverkas',         fas: 'Tillverkning', text: 'Metallerna blir komponenter, kretsar och ett batteri.' },
     mont:      { kort: 'Telefonen monteras',       fas: 'Tillverkning', text: 'Delarna sätts ihop till en telefon.' },
     manvands:  { kort: 'Används i flera år',       fas: 'Användning',   text: 'Telefonen används i många år – det är då miljövinsten blir stor.' },
-    mlamnas:   { kort: 'Lämnas in',                fas: 'Avfall',       text: 'Den gamla telefonen lämnas till återvinning i stället för i soporna.' },
+    mlamnas:   { kort: 'Lämnas in',                fas: 'Insamling',       text: 'Den gamla telefonen lämnas till återvinning i stället för i soporna.' },
     mmetall:   { kort: 'Metaller tas tillvara',    fas: 'Återvinning',  text: 'Metallerna tas tillvara och kan användas i nya produkter.' },
     /* --- jeans --- */
     jodlas:    { kort: 'Bomull odlas',             fas: 'Råvara',      text: 'Bomull kräver mycket vatten – ungefär 10 000 liter per kilo bomull.' },
@@ -75,7 +75,7 @@
     eavfall:   { kort: 'Blir avfall',              fas: 'Avfall',       text: 'Plastfilmen gör muggen svår att återvinna som papper.' },
     eforbranns:{ kort: 'Förbränns',                fas: 'Avfall',       text: 'Muggen blir oftast energi i en förbränningsanläggning.' },
     /* --- glasburk --- */
-    gsand:     { kort: 'Sand smälts',              fas: 'Råvara',      text: 'Glasburken börjar som sand som smälts med soda och kalk.' },
+    gsand:     { kort: 'Sand, soda och kalk',              fas: 'Råvara',      text: 'Glasburken börjar som sand som smälts med soda och kalk.' },
     gforma2:   { kort: 'Burken formas',            fas: 'Tillverkning', text: 'Glasmassan formas till en burk.' },
     gfylls:    { kort: 'Fylls och används',        fas: 'Användning',   text: 'Burken fylls med mat och används i hemmet.' },
     ggaterv:   { kort: 'Lämnas i glasåtervinning', fas: 'Insamling',    text: 'Den tomma burken lämnas i glasåtervinningen.' },
@@ -91,7 +91,7 @@
           paverkan: 'Att smälta nytt glas kräver mycket energi. Återvunnet glas smälter vid lägre temperatur.' },
         { titel: 'Aluminiumburk', scen: 'burk', fraga: 'Bygg burkens väg från malm till fylld burk.',
           ankare: ['bauxit'], kedja: ['bauxit', 'oxid', 'asmalt', 'vals', 'aburk'],
-          paverkan: 'Ny aluminium kräver mycket el. Återvinning sparar cirka 95 procent av energin.' },
+          paverkan: 'Nytt aluminium kräver mycket el. Återvinning sparar cirka 95 procent av energin.' },
         { titel: 'Papperspåse', scen: 'papper', fraga: 'Bygg påsens väg från skog till färdig påse.',
           ankare: ['tall'], kedja: ['tall', 'flis', 'pmassa', 'pase'],
           paverkan: 'Papper kommer från skog. En påse som används många gånger belastar mindre.' },
@@ -112,7 +112,7 @@
           paverkan: 'Returpapper sparar skog, men varje återvinning gör fibrerna kortare.' },
         { titel: 'Matavfallet blir biogas', scen: 'mat', fraga: 'Bygg vägen från matrester till biogas och gödsel.',
           ankare: [], kedja: ['mslangs', 'mkors', 'mrotas', 'mbiogas', 'mgodsel'],
-          paverkan: 'Biogas ersätter fossil bensin, och biogödseln gör att näringen kommer tillbaka till jorden.' }
+          paverkan: 'Biogas ersätter fossil diesel och bensin, och biogödseln gör att näringen kommer tillbaka till jorden.' }
       ] },
     { nr: 3, titel: 'Nivå 3 – Hela livscykeln och miljön',
       uppdrag: [
@@ -125,7 +125,7 @@
         { titel: 'Engångsmuggen', scen: 'mugg', fraga: 'Bygg engångsmuggens livscykel, från skog till avfall.',
           ankare: [], kedja: ['eskog', 'epapper', 'emugg', 'eanvands', 'eavfall', 'eforbranns'],
           paverkan: 'En engångsmugg används i minuter men tar resurser i anspråk. En mugg du diskar räcker länge.' },
-        { titel: 'Glasburken', scen: 'burk', fraga: 'Bygg glasburkens livscykel, från sand till nytt glas.',
+        { titel: 'Glasburken', scen: 'glasburk', fraga: 'Bygg glasburkens livscykel, från sand till nytt glas.',
           ankare: [], kedja: ['gsand', 'gforma2', 'gfylls', 'ggaterv', 'gsmalts2', 'gomigen'],
           paverkan: 'Glas väger mycket, så transporterna kostar energi – men glaset kan återvinnas hur många gånger som helst.' }
       ] }
@@ -134,7 +134,7 @@
   const FRASER = {
     start: 'Bygg kedjan i rätt ordning: tryck på ett steg i lådan så hamnar det i första tomma rutan. Tryck på en fylld ruta om du vill ta bort steget.',
     ratt: 'Bra! Det steget hör hemma där.',
-    felPos: 'Det här steget kommer senare. Ta bort det och lägg ett som hör hemma här.',
+    felPos: 'Det här steget kommer senare. Välj ett steg som hör hemma här.',
     fel2: 'Fundera: vad hände precis före det här steget? Jag visar rätt bricka.',
     tillbaka: 'Steget är tillbaka i lådan. Bygg vidare!',
     klarniva: 'Kedjan är rätt byggd!',

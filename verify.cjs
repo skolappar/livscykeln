@@ -34,7 +34,7 @@ const FACIT = {
   'Mobiltelefonen': ['Malmer bryts', 'Delar tillverkas', 'Telefonen monteras', 'Används i flera år', 'Lämnas in', 'Metaller tas tillvara'],
   'Jeansen': ['Bomull odlas', 'Garn och tyg', 'Tyg färgas och sys', 'Används och tvättas', 'Second hand', 'Blir ny fiber'],
   'Engångsmuggen': ['Skog avverkas', 'Papper tillverkas', 'Muggen formas', 'Används en kort stund', 'Blir avfall', 'Förbränns'],
-  'Glasburken': ['Sand smälts', 'Burken formas', 'Fylls och används', 'Lämnas i glasåtervinning', 'Krossas och smälts om', 'Blir nytt glas']
+  'Glasburken': ['Sand, soda och kalk', 'Burken formas', 'Fylls och används', 'Lämnas i glasåtervinning', 'Krossas och smälts om', 'Blir nytt glas']
 };
 
 const FASER = ['Råvara', 'Tillverkning', 'Användning', 'Insamling', 'Återvinning', 'Avfall'];
